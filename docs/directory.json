@@ -4,16 +4,16 @@
         "url": "https://github.com/redcanaryco/atomic-red-team.git",
         "description": "Small and highly portable detection tests based on MITRE's ATT&CK.",
         "watchers": 369,
-        "forks": 3281,
-        "stars": 12959
+        "forks": 3284,
+        "stars": 12963
     },
     {
         "path": "projects/adversarysim/platforms/caldera",
         "url": "https://github.com/mitre/caldera.git",
         "description": "Automated Adversary Emulation Platform",
         "watchers": 182,
-        "forks": 1425,
-        "stars": 7600
+        "forks": 1426,
+        "stars": 7603
     },
     {
         "path": "projects/adversarysim/platforms/joystick",
@@ -37,7 +37,7 @@
         "description": "A browser extension for OSINT search",
         "watchers": 38,
         "forks": 195,
-        "stars": 1901
+        "stars": 1902
     },
     {
         "path": "projects/browser/tools/Cyber-Search-Shortcuts",
@@ -85,7 +85,7 @@
         "description": "Collection of KQL queries",
         "watchers": 93,
         "forks": 381,
-        "stars": 1662
+        "stars": 1663
     },
     {
         "path": "projects/cloud/azure/CRT",
@@ -211,9 +211,9 @@
         "path": "projects/cloud/multitools/stratus-red-team",
         "url": "https://github.com/DataDog/stratus-red-team.git",
         "description": ":cloud: :zap: Granular, Actionable Adversary Emulation for the Cloud",
-        "watchers": 38,
+        "watchers": 39,
         "forks": 333,
-        "stars": 2468
+        "stars": 2469
     },
     {
         "path": "projects/cloud/multitools/cloud_enum",
@@ -229,7 +229,7 @@
         "description": "Multi-Cloud Security Auditing Tool",
         "watchers": 136,
         "forks": 1241,
-        "stars": 7892
+        "stars": 7893
     },
     {
         "path": "projects/cloud/multitools/SkyArk",
@@ -260,8 +260,8 @@
         "url": "https://github.com/devsecops/awesome-devsecops.git",
         "description": "An authoritative list of awesome devsecops tools with the help from community experiments and contributions.",
         "watchers": 235,
-        "forks": 1249,
-        "stars": 5528
+        "forks": 1252,
+        "stars": 5529
     },
     {
         "path": "projects/devsec/docs/the_cyber_plumbers_handbook",
@@ -285,7 +285,7 @@
         "description": "Wiki to collect Red Team infrastructure hardening resources",
         "watchers": 208,
         "forks": 902,
-        "stars": 4565
+        "stars": 4566
     },
     {
         "path": "projects/devsec/docs/docker-bench-security",
@@ -293,7 +293,7 @@
         "description": "The Docker Bench for Security is a script that checks for dozens of common best-practices around deploying Docker containers in production.",
         "watchers": 231,
         "forks": 1030,
-        "stars": 9717
+        "stars": 9718
     },
     {
         "path": "projects/devsec/instrumentation/auditd",
@@ -308,16 +308,16 @@
         "url": "https://github.com/osquery/osquery.git",
         "description": "SQL powered operating system instrumentation, monitoring, and analytics.",
         "watchers": 655,
-        "forks": 2659,
-        "stars": 23819
+        "forks": 2661,
+        "stars": 23823
     },
     {
         "path": "projects/devsec/lab/Ventoy",
         "url": "https://github.com/ventoy/Ventoy.git",
         "description": "A new bootable USB solution.",
-        "watchers": 722,
-        "forks": 5098,
-        "stars": 81393
+        "watchers": 726,
+        "forks": 5101,
+        "stars": 81442
     },
     {
         "path": "projects/devsec/lab/dockerfiles",
@@ -325,23 +325,23 @@
         "description": "Various Dockerfiles I use on the desktop and on servers.",
         "watchers": 413,
         "forks": 2486,
-        "stars": 13945
+        "stars": 13946
     },
     {
         "path": "projects/devsec/networking/nebula",
         "url": "https://github.com/slackhq/nebula.git",
         "description": "A scalable overlay networking tool with a focus on performance, simplicity and security",
         "watchers": 230,
-        "forks": 1208,
-        "stars": 18593
+        "forks": 1209,
+        "stars": 18595
     },
     {
         "path": "projects/devsec/networking/mubeng",
         "url": "https://github.com/kitabisa/mubeng.git",
         "description": "An incredibly fast proxy checker & IP rotator with ease.",
         "watchers": 32,
-        "forks": 282,
-        "stars": 2813
+        "forks": 283,
+        "stars": 2815
     },
     {
         "path": "projects/devsec/networking/dnscrypt-proxy",
@@ -349,22 +349,22 @@
         "description": "dnscrypt-proxy 2 - A flexible DNS proxy, with support for encrypted DNS protocols.",
         "watchers": 312,
         "forks": 1135,
-        "stars": 13902
+        "stars": 13903
     },
     {
         "path": "projects/devsec/networking/teleport",
         "url": "https://github.com/gravitational/teleport.git",
         "description": "The easiest, and most secure way to access and protect all of your infrastructure.",
         "watchers": 235,
-        "forks": 2204,
-        "stars": 21158
+        "forks": 2205,
+        "stars": 21162
     },
     {
         "path": "projects/devsec/networking/pwnat",
         "url": "https://github.com/samyk/pwnat.git",
         "description": "The only tool/technique to punch holes through firewalls/NATs where multiple clients & server can be behind separate NATs without any 3rd party involvement. Pwnat is a newly developed technique, exploiting a property of NAT translation tables, with no 3rd party, port forwarding, DMZ, DNS, router admin requirements, STUN/TURN/UPnP/ICE, or spoofing.",
         "watchers": 141,
-        "forks": 507,
+        "forks": 508,
         "stars": 3945
     },
     {
@@ -413,7 +413,7 @@
         "description": "The dynamic infrastructure framework for everybody! Distribute the workload of many different scanning tools with ease, including nmap, ffuf, masscan, nuclei, meg and many more!",
         "watchers": 88,
         "forks": 716,
-        "stars": 4439
+        "stars": 4440
     },
     {
         "path": "projects/docs/security-cheatsheets",
@@ -428,8 +428,8 @@
         "url": "https://github.com/trimstray/the-book-of-secret-knowledge.git",
         "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
         "watchers": 2876,
-        "forks": 15036,
-        "stars": 263109
+        "forks": 15045,
+        "stars": 263386
     },
     {
         "path": "projects/docs/Infosec_Reference",
@@ -476,8 +476,8 @@
         "url": "https://github.com/wsargent/docker-cheat-sheet.git",
         "description": "Docker Cheat Sheet",
         "watchers": 723,
-        "forks": 4592,
-        "stars": 22557
+        "forks": 4591,
+        "stars": 22556
     },
     {
         "path": "projects/email/checkdmarc",
@@ -500,8 +500,8 @@
         "url": "https://github.com/sleuthkit/sleuthkit.git",
         "description": "The Sleuth Kit\u00ae (TSK) is a library and collection of command line digital forensics tools that allow you to investigate volume and file system data. The library can be incorporated into larger digital forensics tools and the command line tools can be directly used to find evidence. ",
         "watchers": 172,
-        "forks": 724,
-        "stars": 3209
+        "forks": 725,
+        "stars": 3211
     },
     {
         "path": "projects/incidentresponse/alerting-detection-strategy-framework",
@@ -524,8 +524,8 @@
         "url": "https://github.com/Neo23x0/Loki.git",
         "description": "Loki - Simple IOC and YARA Scanner",
         "watchers": 180,
-        "forks": 613,
-        "stars": 3811
+        "forks": 612,
+        "stars": 3812
     },
     {
         "path": "projects/incidentresponse/Fenrir",
@@ -564,8 +564,8 @@
         "url": "https://github.com/hslatman/awesome-threat-intelligence.git",
         "description": "A curated list of Awesome Threat Intelligence resources",
         "watchers": 572,
-        "forks": 1905,
-        "stars": 10918
+        "forks": 1908,
+        "stars": 10919
     },
     {
         "path": "projects/intel/platforms/opencti",
@@ -573,7 +573,7 @@
         "description": "Open Cyber Threat Intelligence Platform",
         "watchers": 155,
         "forks": 1540,
-        "stars": 10484
+        "stars": 10495
     },
     {
         "path": "projects/intel/platforms/yeti",
@@ -587,9 +587,9 @@
         "path": "projects/intel/platforms/MISP",
         "url": "https://github.com/MISP/MISP.git",
         "description": "MISP (core software) - Open Source Threat Intelligence and Sharing Platform",
-        "watchers": 280,
-        "forks": 1687,
-        "stars": 6720
+        "watchers": 281,
+        "forks": 1688,
+        "stars": 6727
     },
     {
         "path": "projects/malware/fame",
@@ -605,7 +605,7 @@
         "description": "Malwoverview is a first response tool for threat hunting across VirusTotal, Hybrid Analysis, URLHaus, Polyswarm, Malshare, Alien Vault, Malpedia, Malware Bazaar, ThreatFox, Triage, IPInfo, Shodan, AbuseIPDB, GreyNoise, URLScan.io, Whois/RDAP, NIST, and VulnCheck. Supports LLM enrichment, IOC extraction, YARA scanning, and Android analysis.",
         "watchers": 128,
         "forks": 555,
-        "stars": 4155
+        "stars": 4156
     },
     {
         "path": "projects/malware/cli/munin",
@@ -628,16 +628,16 @@
         "url": "https://github.com/kevoreilly/CAPEv2.git",
         "description": "Malware Configuration And Payload Extraction",
         "watchers": 65,
-        "forks": 639,
-        "stars": 3727
+        "forks": 640,
+        "stars": 3728
     },
     {
         "path": "projects/malware/re/radare2",
         "url": "https://github.com/radareorg/radare2.git",
         "description": "UNIX-like reverse engineering framework and command-line toolset",
         "watchers": 488,
-        "forks": 3475,
-        "stars": 25562
+        "forks": 3478,
+        "stars": 25563
     },
     {
         "path": "projects/malware/re/aa-tools",
@@ -652,16 +652,16 @@
         "url": "https://github.com/danielplohmann/smda.git",
         "description": "SMDA is a minimalist recursive disassembler library that is optimized for accurate Control Flow Graph (CFG) recovery from memory dumps.",
         "watchers": 13,
-        "forks": 39,
+        "forks": 38,
         "stars": 264
     },
     {
         "path": "projects/malware/scanning/strelka",
         "url": "https://github.com/target/strelka.git",
         "description": "Real-time, container-based file scanning at enterprise scale",
-        "watchers": 37,
+        "watchers": 36,
         "forks": 145,
-        "stars": 1009
+        "stars": 1010
     },
     {
         "path": "projects/malware/scanning/strelka-ui",
@@ -677,7 +677,7 @@
         "description": "The Swiss Army knife for 802.11, BLE, HID, CAN-bus, IPv4 and IPv6 networks reconnaissance and MITM attacks.",
         "watchers": 417,
         "forks": 1747,
-        "stars": 20393
+        "stars": 20400
     },
     {
         "path": "projects/network/analysis/rita",
@@ -692,8 +692,8 @@
         "url": "https://github.com/snort3/snort3.git",
         "description": "Snort++",
         "watchers": 125,
-        "forks": 698,
-        "stars": 3493
+        "forks": 699,
+        "stars": 3495
     },
     {
         "path": "projects/network/poisoning/Responder",
@@ -701,7 +701,7 @@
         "description": "Responder is a LLMNR, NBT-NS and MDNS poisoner, with built-in HTTP/SMB/MSSQL/FTP/LDAP rogue authentication server supporting NTLMv1/NTLMv2/LMv2, Extended Security NTLMSSP and Basic HTTP authentication. ",
         "watchers": 141,
         "forks": 1804,
-        "stars": 6692
+        "stars": 6694
     },
     {
         "path": "projects/network/stressing/slowloris",
@@ -709,14 +709,14 @@
         "description": "Low bandwidth DoS tool. Slowloris rewrite in Python.",
         "watchers": 69,
         "forks": 732,
-        "stars": 2851
+        "stars": 2852
     },
     {
         "path": "projects/network/stressing/Raven-Storm",
         "url": "https://github.com/Tmpertor/Raven-Storm.git",
         "description": "Raven-Storm is a powerful DDoS toolkit for penetration tests, including attacks for several protocols written in python. Takedown many connections using several exotic and classic protocols.",
         "watchers": 1,
-        "forks": 186,
+        "forks": 187,
         "stars": 754
     },
     {
@@ -724,8 +724,8 @@
         "url": "https://github.com/nabla-c0d3/ssl-kill-switch2.git",
         "description": "Blackbox tool to disable SSL certificate validation - including certificate pinning - within iOS and macOS applications.",
         "watchers": 108,
-        "forks": 490,
-        "stars": 3322
+        "forks": 491,
+        "stars": 3323
     },
     {
         "path": "projects/network/tapping/justniffer",
@@ -740,15 +740,15 @@
         "url": "https://github.com/aircrack-ng/aircrack-ng.git",
         "description": "WiFi security auditing tools suite",
         "watchers": 325,
-        "forks": 1419,
-        "stars": 7998
+        "forks": 1420,
+        "stars": 8003
     },
     {
         "path": "projects/os/apple/docs/osx-and-ios-security-awesome",
         "url": "https://github.com/ashishb/osx-and-ios-security-awesome.git",
         "description": "OSX and iOS related security tools",
         "watchers": 62,
-        "forks": 230,
+        "forks": 231,
         "stars": 1783
     },
     {
@@ -780,7 +780,7 @@
         "url": "https://github.com/sensepost/objection.git",
         "description": "\ud83d\udcf1 objection - runtime mobile exploration",
         "watchers": 154,
-        "forks": 1014,
+        "forks": 1016,
         "stars": 9546
     },
     {
@@ -788,15 +788,15 @@
         "url": "https://github.com/MobSF/Mobile-Security-Framework-MobSF.git",
         "description": "Mobile Security Framework (MobSF) is an automated, all-in-one mobile application (Android/iOS/Windows) pen-testing, malware analysis and security assessment framework capable of performing static and dynamic analysis.",
         "watchers": 592,
-        "forks": 3844,
-        "stars": 22411
+        "forks": 3852,
+        "stars": 22426
     },
     {
         "path": "projects/os/mobile/android/andriller",
         "url": "https://github.com/den4uk/andriller.git",
         "description": "\ud83d\udcf1 Andriller - is software utility with a collection of forensic tools for smartphones. It performs read-only, forensically sound, non-destructive acquisition from Android devices.",
         "watchers": 53,
-        "forks": 258,
+        "forks": 259,
         "stars": 1631
     },
     {
@@ -812,24 +812,24 @@
         "url": "https://github.com/tanprathan/MobileApp-Pentest-Cheatsheet.git",
         "description": "The Mobile App Pentest cheat sheet was created to provide concise collection of high value information on specific mobile application penetration testing topics.",
         "watchers": 222,
-        "forks": 1318,
-        "stars": 5329
+        "forks": 1317,
+        "stars": 5330
     },
     {
         "path": "projects/os/mobile/docs/owasp-mstg",
         "url": "https://github.com/OWASP/owasp-mstg.git",
         "description": "The OWASP Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing and reverse engineering. It describes technical processes for verifying the OWASP Mobile Security Weakness Enumeration (MASWE) weaknesses, which are in alignment with the OWASP MASVS.",
         "watchers": 408,
-        "forks": 2862,
-        "stars": 13388
+        "forks": 2864,
+        "stars": 13392
     },
     {
         "path": "projects/os/mobile/ios/iLEAPP",
         "url": "https://github.com/abrignoni/iLEAPP.git",
         "description": "iOS Logs, Events, And Plist Parser",
         "watchers": 26,
-        "forks": 331,
-        "stars": 1481
+        "forks": 332,
+        "stars": 1483
     },
     {
         "path": "projects/os/mobile/ios/RE-iOS-Apps",
@@ -837,7 +837,7 @@
         "description": "A completely free, open source and online course about Reverse Engineering iOS Applications.",
         "watchers": 117,
         "forks": 377,
-        "stars": 2923
+        "stars": 2924
     },
     {
         "path": "projects/phishing/detect/miteru",
@@ -853,7 +853,7 @@
         "description": "Phishing catcher using Certstream",
         "watchers": 83,
         "forks": 357,
-        "stars": 1833
+        "stars": 1832
     },
     {
         "path": "projects/phishing/detect/StalkPhish",
@@ -869,15 +869,15 @@
         "description": "Generate Professional Phishing Emails Fast And Easy",
         "watchers": 48,
         "forks": 248,
-        "stars": 1447
+        "stars": 1448
     },
     {
         "path": "projects/phishing/spoofing/espoofer",
         "url": "https://github.com/chenjj/espoofer.git",
         "description": "An email spoofing testing tool that aims to bypass SPF/DKIM/DMARC and forge DKIM signatures.\ud83c\udf7b",
         "watchers": 24,
-        "forks": 280,
-        "stars": 1772
+        "forks": 279,
+        "stars": 1773
     },
     {
         "path": "projects/platforms/burp/IPRotate_Burp_Extension",
@@ -893,15 +893,15 @@
         "description": "Collection of example YARA-L rules for use within Google Security Operations",
         "watchers": 41,
         "forks": 145,
-        "stars": 531
+        "stars": 532
     },
     {
         "path": "projects/platforms/elastic/detection-rules",
         "url": "https://github.com/elastic/detection-rules.git",
         "description": "",
         "watchers": 87,
-        "forks": 770,
-        "stars": 3021
+        "forks": 771,
+        "stars": 3026
     },
     {
         "path": "projects/platforms/mde/FalconFriday",
@@ -917,7 +917,7 @@
         "description": "Clusters and elements to attach to MISP events or attributes (like threat actors)",
         "watchers": 48,
         "forks": 323,
-        "stars": 655
+        "stars": 656
     },
     {
         "path": "projects/platforms/misp/misp-warninglists",
@@ -932,7 +932,7 @@
         "url": "https://github.com/splunk/attack_data.git",
         "description": "A repository of curated datasets from various attacks",
         "watchers": 38,
-        "forks": 160,
+        "forks": 159,
         "stars": 853
     },
     {
@@ -949,7 +949,7 @@
         "description": "A DNS reconnaissance tool for locating non-contiguous IP space.",
         "watchers": 52,
         "forks": 217,
-        "stars": 1831
+        "stars": 1832
     },
     {
         "path": "projects/recon/dns/SubDomainizer",
@@ -957,7 +957,7 @@
         "description": "A tool to find subdomains and interesting things hidden inside, external Javascript files of page, folder, and Github.",
         "watchers": 41,
         "forks": 234,
-        "stars": 1913
+        "stars": 1914
     },
     {
         "path": "projects/recon/dns/dnsrecon",
@@ -965,7 +965,7 @@
         "description": "DNS Enumeration Script",
         "watchers": 90,
         "forks": 574,
-        "stars": 3098
+        "stars": 3099
     },
     {
         "path": "projects/recon/dns/HostHunter",
@@ -981,7 +981,7 @@
         "description": "Open Source Intelligence gathering tool aimed at reducing the time spent harvesting information from open sources.",
         "watchers": 141,
         "forks": 949,
-        "stars": 6079
+        "stars": 6083
     },
     {
         "path": "projects/recon/dns/Sudomy",
@@ -995,17 +995,17 @@
         "path": "projects/recon/docs/awesome-osint",
         "url": "https://github.com/jivoi/awesome-osint.git",
         "description": ":scream: A curated list of amazingly awesome OSINT",
-        "watchers": 737,
-        "forks": 4400,
-        "stars": 31553
+        "watchers": 736,
+        "forks": 4418,
+        "stars": 31586
     },
     {
         "path": "projects/recon/docs/OSINT",
         "url": "https://github.com/sinwindie/OSINT.git",
         "description": "Collections of tools and methods created to aid in OSINT collection",
         "watchers": 128,
-        "forks": 493,
-        "stars": 3844
+        "forks": 494,
+        "stars": 3845
     },
     {
         "path": "projects/recon/domaintools/Hunting-New-Registered-Domains",
@@ -1029,7 +1029,7 @@
         "description": "ExifTool meta information reader/writer",
         "watchers": 61,
         "forks": 508,
-        "stars": 5345
+        "stars": 5350
     },
     {
         "path": "projects/recon/images/unredacter",
@@ -1037,15 +1037,15 @@
         "description": "Never ever ever use pixelation as a redaction technique",
         "watchers": 72,
         "forks": 805,
-        "stars": 8423
+        "stars": 8424
     },
     {
         "path": "projects/recon/platforms/spiderfoot",
         "url": "https://github.com/smicallef/spiderfoot.git",
         "description": "SpiderFoot automates OSINT for threat intelligence and mapping your attack surface.",
         "watchers": 582,
-        "forks": 4209,
-        "stars": 25193
+        "forks": 4218,
+        "stars": 25225
     },
     {
         "path": "projects/recon/platforms/mihari",
@@ -1077,7 +1077,7 @@
         "description": "AutoRecon is a multi-threaded network reconnaissance tool which performs automated enumeration of services.",
         "watchers": 108,
         "forks": 967,
-        "stars": 6158
+        "stars": 6159
     },
     {
         "path": "projects/recon/webhosts/CloudFlair",
@@ -1085,7 +1085,7 @@
         "description": "\ud83d\udd0e Find origin servers of websites behind CloudFlare by using Internet-wide scan data from Censys.",
         "watchers": 57,
         "forks": 384,
-        "stars": 2989
+        "stars": 2990
     },
     {
         "path": "projects/recon/webhosts/cloud-ranges",
@@ -1109,7 +1109,7 @@
         "description": "Fetch known URLs from AlienVault's Open Threat Exchange, the Wayback Machine, and Common Crawl.",
         "watchers": 49,
         "forks": 533,
-        "stars": 5196
+        "stars": 5198
     },
     {
         "path": "projects/recon/websites/waybackpack",
@@ -1117,23 +1117,23 @@
         "description": "Download the entire Wayback Machine archive for a given URL.",
         "watchers": 68,
         "forks": 216,
-        "stars": 3249
+        "stars": 3250
     },
     {
         "path": "projects/scanning/ports/RustScan",
         "url": "https://github.com/RustScan/RustScan.git",
         "description": "\ud83e\udd16 The Modern Port Scanner \ud83e\udd16",
-        "watchers": 160,
-        "forks": 1430,
-        "stars": 20872
+        "watchers": 159,
+        "forks": 1431,
+        "stars": 20883
     },
     {
         "path": "projects/scanning/ports/masscan",
         "url": "https://github.com/robertdavidgraham/masscan.git",
         "description": "TCP port scanner, spews SYN packets asynchronously, scanning entire Internet in under 5 minutes.",
         "watchers": 637,
-        "forks": 3251,
-        "stars": 26200
+        "forks": 3253,
+        "stars": 26201
     },
     {
         "path": "projects/scanning/ports/jfscan",
@@ -1163,17 +1163,17 @@
         "path": "projects/scanning/vulns/nuclei",
         "url": "https://github.com/projectdiscovery/nuclei.git",
         "description": "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations.",
-        "watchers": 280,
-        "forks": 4103,
-        "stars": 33518
+        "watchers": 281,
+        "forks": 4107,
+        "stars": 33544
     },
     {
         "path": "projects/scanning/vulns/nmap-vulners",
         "url": "https://github.com/vulnersCom/nmap-vulners.git",
         "description": "Nmap NSE scripts that turn a service scan into CVEs, CVSS scores and known exploits \u2014 fingerprints software from HTTP responses and checks every detected CPE against the Vulners database.",
         "watchers": 131,
-        "forks": 567,
-        "stars": 3531
+        "forks": 568,
+        "stars": 3533
     },
     {
         "path": "projects/scanning/vulns/tsunami-security-scanner",
@@ -1181,7 +1181,7 @@
         "description": "Tsunami is a general purpose network security scanner with an extensible plugin system for detecting high severity vulnerabilities with high confidence.",
         "watchers": 303,
         "forks": 932,
-        "stars": 8633
+        "stars": 8634
     },
     {
         "path": "projects/scanning/vulns/flan",
@@ -1204,8 +1204,8 @@
         "url": "https://github.com/aquasecurity/trivy.git",
         "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
         "watchers": 228,
-        "forks": 986,
-        "stars": 39972
+        "forks": 989,
+        "stars": 40013
     },
     {
         "path": "projects/scanning/vulns/webservices/w3af",
@@ -1220,24 +1220,24 @@
         "url": "https://github.com/sqlmapproject/sqlmap.git",
         "description": "Automatic SQL injection and database takeover tool",
         "watchers": 1107,
-        "forks": 6481,
-        "stars": 39117
+        "forks": 6482,
+        "stars": 39128
     },
     {
         "path": "projects/scanning/webservices/ffuf",
         "url": "https://github.com/ffuf/ffuf.git",
         "description": "Fast web fuzzer written in Go",
         "watchers": 162,
-        "forks": 1648,
-        "stars": 17151
+        "forks": 1649,
+        "stars": 17158
     },
     {
         "path": "projects/scanning/webservices/dirsearch",
         "url": "https://github.com/maurosoria/dirsearch.git",
         "description": "Web path scanner",
         "watchers": 304,
-        "forks": 2466,
-        "stars": 15143
+        "forks": 2467,
+        "stars": 15145
     },
     {
         "path": "projects/scanning/webservices/CMSeeK",
@@ -1261,7 +1261,7 @@
         "description": "Take a list of domains and probe for working HTTP and HTTPS servers",
         "watchers": 43,
         "forks": 523,
-        "stars": 3126
+        "stars": 3127
     },
     {
         "path": "projects/scanning/webservices/EyeWitness",
@@ -1277,7 +1277,7 @@
         "description": "\ud83d\udd0d A collection of interesting, funny, and depressing search queries to plug into shodan.io \ud83d\udc69\u200d\ud83d\udcbb",
         "watchers": 186,
         "forks": 1041,
-        "stars": 7886
+        "stars": 7885
     },
     {
         "path": "projects/searchdorks/vti-dorks",
@@ -1293,7 +1293,7 @@
         "description": "Find leaked secrets via github search",
         "watchers": 89,
         "forks": 643,
-        "stars": 3313
+        "stars": 3314
     },
     {
         "path": "projects/searchdorks/oxdork",
@@ -1356,8 +1356,8 @@
         "url": "https://github.com/InQuest/awesome-yara.git",
         "description": "A curated list of awesome YARA rules, tools, and people.",
         "watchers": 182,
-        "forks": 552,
-        "stars": 4329
+        "forks": 551,
+        "stars": 4330
     },
     {
         "path": "projects/signatures/yara-signator",
@@ -1372,8 +1372,8 @@
         "url": "https://github.com/SigmaHQ/sigma.git",
         "description": "Main Sigma Rule Repository",
         "watchers": 343,
-        "forks": 2996,
-        "stars": 11626
+        "forks": 2993,
+        "stars": 11633
     },
     {
         "path": "projects/socialeng/awesome-social-engineering",
@@ -1396,8 +1396,8 @@
         "url": "https://github.com/mxrch/GHunt.git",
         "description": "\ud83d\udd75\ufe0f\u200d\u2642\ufe0f Offensive Google framework.",
         "watchers": 562,
-        "forks": 1762,
-        "stars": 19942
+        "forks": 1763,
+        "stars": 19946
     },
     {
         "path": "projects/socials/discord/Discord-History-Tracker",
@@ -1427,9 +1427,9 @@
         "path": "projects/socials/instagram/Osintgram",
         "url": "https://github.com/Datalux/Osintgram.git",
         "description": "Osintgram is a OSINT tool on Instagram. It offers an interactive shell to perform analysis on Instagram account of any users by its nickname",
-        "watchers": 282,
-        "forks": 3330,
-        "stars": 16010
+        "watchers": 283,
+        "forks": 3335,
+        "stars": 16028
     },
     {
         "path": "projects/socials/leaks/Cr3dOv3r",
@@ -1452,8 +1452,8 @@
         "url": "https://github.com/khast3x/h8mail.git",
         "description": "Email OSINT & Password breach hunting tool, locally or using premium services. Supports chasing down related email",
         "watchers": 126,
-        "forks": 624,
-        "stars": 5403
+        "forks": 625,
+        "stars": 5404
     },
     {
         "path": "projects/socials/linkedin/CrossLinked",
@@ -1467,17 +1467,17 @@
         "path": "projects/socials/recon/sherlock",
         "url": "https://github.com/sherlock-project/sherlock.git",
         "description": "Hunt down social media accounts by username across social networks",
-        "watchers": 1536,
-        "forks": 13684,
-        "stars": 120377
+        "watchers": 1535,
+        "forks": 13717,
+        "stars": 120793
     },
     {
         "path": "projects/socials/recon/holehe",
         "url": "https://github.com/megadose/holehe.git",
         "description": "holehe allows you to check if the mail is used on different sites like twitter, instagram and will retrieve information on sites with the forgotten password function.",
         "watchers": 329,
-        "forks": 2045,
-        "stars": 15837
+        "forks": 2046,
+        "stars": 15860
     },
     {
         "path": "projects/socials/recon/socialscan",
@@ -1501,7 +1501,7 @@
         "description": "A OSINT tool to obtain a target's phone number just by having his email address",
         "watchers": 58,
         "forks": 318,
-        "stars": 2845
+        "stars": 2846
     },
     {
         "path": "projects/tor/VigilantOnion",
@@ -1509,7 +1509,7 @@
         "description": ":snake: - Crawler on tor network sites, searching for keywords.",
         "watchers": 8,
         "forks": 23,
-        "stars": 181
+        "stars": 182
     },
     {
         "path": "projects/tor/freshonions-torscraper",
@@ -1517,7 +1517,7 @@
         "description": "Fresh Onions is an open source TOR spider / hidden service onion crawler hosted at zlal32teyptf4tvi.onion",
         "watchers": 38,
         "forks": 142,
-        "stars": 545
+        "stars": 547
     },
     {
         "path": "projects/intel/generators/ThreatIngestor",
@@ -1525,15 +1525,15 @@
         "description": "Extract and aggregate threat intelligence.",
         "watchers": 40,
         "forks": 135,
-        "stars": 935
+        "stars": 936
     },
     {
         "path": "projects/recon/docs/osint_stuff_tool_collection",
         "url": "https://github.com/cipher387/osint_stuff_tool_collection.git",
         "description": "A collection of several hundred online tools for OSINT",
         "watchers": 163,
-        "forks": 1162,
-        "stars": 9316
+        "forks": 1183,
+        "stars": 9361
     },
     {
         "path": "projects/os/apple/cookienapper",
@@ -1555,17 +1555,17 @@
         "path": "projects/incidentresponse/platforms/iris-web",
         "url": "https://github.com/dfir-iris/iris-web.git",
         "description": "Collaborative Incident Response platform",
-        "watchers": 33,
+        "watchers": 34,
         "forks": 342,
-        "stars": 1648
+        "stars": 1652
     },
     {
         "path": "projects/investigations/datashare",
         "url": "https://github.com/ICIJ/datashare.git",
         "description": "A self\u2011hosted search engine for documents",
         "watchers": 26,
-        "forks": 76,
-        "stars": 786
+        "forks": 77,
+        "stars": 787
     },
     {
         "path": "projects/cloud/azure/PowerZure",
@@ -1604,8 +1604,8 @@
         "url": "https://github.com/FiloSottile/age.git",
         "description": "A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.",
         "watchers": 153,
-        "forks": 697,
-        "stars": 24621
+        "forks": 701,
+        "stars": 24675
     },
     {
         "path": "projects/malware/scanning/pandora",
@@ -1621,7 +1621,7 @@
         "description": "An OOB interaction gathering server and client library",
         "watchers": 36,
         "forks": 494,
-        "stars": 4677
+        "stars": 4679
     },
     {
         "path": "projects/socials/telegram/Telepathy",
@@ -1629,7 +1629,7 @@
         "description": "Public release of Telepathy, an OSINT toolkit for investigating Telegram chats.",
         "watchers": 19,
         "forks": 165,
-        "stars": 1272
+        "stars": 1273
     },
     {
         "path": "projects/intel/visualisers/RedEye",
@@ -1653,7 +1653,7 @@
         "description": "\ud83d\udc19 Track down GitHub users.",
         "watchers": 12,
         "forks": 82,
-        "stars": 1041
+        "stars": 1042
     },
     {
         "path": "projects/wordlists/webapp-wordlists",
@@ -1668,16 +1668,16 @@
         "url": "https://github.com/argosopentech/argos-translate.git",
         "description": "Open-source offline translation library written in Python",
         "watchers": 58,
-        "forks": 513,
-        "stars": 6709
+        "forks": 514,
+        "stars": 6710
     },
     {
         "path": "projects/os/mobile/mvt",
         "url": "https://github.com/mvt-project/mvt.git",
         "description": "MVT (Mobile Verification Toolkit) helps with conducting forensics of mobile devices in order to find signs of a potential compromise.",
         "watchers": 303,
-        "forks": 1588,
-        "stars": 16275
+        "forks": 1591,
+        "stars": 16281
     },
     {
         "path": "projects/scanning/webservices/nginxpwner",
@@ -1691,24 +1691,24 @@
         "path": "projects/platforms/n8n",
         "url": "https://github.com/n8n-io/n8n.git",
         "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-        "watchers": 1194,
-        "forks": 61735,
-        "stars": 212874
+        "watchers": 1196,
+        "forks": 61739,
+        "stars": 213036
     },
     {
         "path": "projects/scanning/webservices/katana",
         "url": "https://github.com/projectdiscovery/katana.git",
         "description": "A next-generation crawling and spidering framework.",
         "watchers": 98,
-        "forks": 1260,
-        "stars": 17925
+        "forks": 1261,
+        "stars": 17934
     },
     {
         "path": "projects/scanning/webservices/hero",
         "url": "https://github.com/ulixee/hero.git",
         "description": "The web browser built for scraping",
         "watchers": 20,
-        "forks": 75,
+        "forks": 76,
         "stars": 1556
     },
     {
@@ -1725,7 +1725,7 @@
         "description": "Rapidly Search and Hunt through Windows Forensic Artefacts",
         "watchers": 57,
         "forks": 314,
-        "stars": 3746
+        "stars": 3749
     },
     {
         "path": "projects/devsec/tools/bpytop",
@@ -1733,7 +1733,7 @@
         "description": "Linux/OSX/FreeBSD resource monitor",
         "watchers": 150,
         "forks": 421,
-        "stars": 10931
+        "stars": 10930
     },
     {
         "path": "projects/devsec/docs/ssh_hardening",
@@ -1747,9 +1747,9 @@
         "path": "projects/devsec/tools/public-apis",
         "url": "https://github.com/public-apis/public-apis.git",
         "description": "A collective list of free APIs",
-        "watchers": 4776,
-        "forks": 56708,
-        "stars": 502636
+        "watchers": 4780,
+        "forks": 56780,
+        "stars": 502825
     },
     {
         "path": "projects/adversarysim/docs/conti-pentester-guide-leak",
@@ -1763,17 +1763,17 @@
         "path": "projects/platforms/uptime-kuma",
         "url": "https://github.com/louislam/uptime-kuma.git",
         "description": "A fancy self-hosted monitoring tool",
-        "watchers": 336,
-        "forks": 8904,
-        "stars": 95130
+        "watchers": 338,
+        "forks": 8903,
+        "stars": 95172
     },
     {
         "path": "projects/os/macos/secretive",
         "url": "https://github.com/maxgoedjen/secretive",
         "description": "Protect your SSH keys with your Mac's Secure Enclave",
         "watchers": 54,
-        "forks": 252,
-        "stars": 9593
+        "forks": 253,
+        "stars": 9615
     },
     {
         "path": "projects/browser/tools/BotD",
@@ -1781,15 +1781,15 @@
         "description": "Free bot detection library that runs in the browser. Detects automation tools and frameworks. No server required, runs 100% on the client. MIT license, no usage restrictions.",
         "watchers": 25,
         "forks": 104,
-        "stars": 1508
+        "stars": 1509
     },
     {
         "path": "projects/platforms/wazuh",
         "url": "https://github.com/wazuh/wazuh",
         "description": "Wazuh - The Open Source Security Platform. Unified XDR and SIEM protection for endpoints and cloud workloads.",
         "watchers": 225,
-        "forks": 2653,
-        "stars": 18028
+        "forks": 2655,
+        "stars": 18049
     },
     {
         "path": "projects/scanning/webservices/colly",
@@ -1804,8 +1804,8 @@
         "url": "https://github.com/dgtlmoon/changedetection.io",
         "description": "Best and simplest tool for website change detection, web page monitoring, and website change alerts. Perfect for tracking content changes, price drops, restock alerts, and website defacement monitoring\u2014 MCP included! all for free or enjoy our SaaS plan!",
         "watchers": 112,
-        "forks": 2297,
-        "stars": 36194
+        "forks": 2303,
+        "stars": 36213
     },
     {
         "path": "projects/devsec/tools/notify",
@@ -1813,15 +1813,15 @@
         "description": "Notify is a Go-based assistance package that enables you to stream the output of several tools (or read from a file) and publish it to a variety of supported platforms.",
         "watchers": 20,
         "forks": 166,
-        "stars": 1626
+        "stars": 1628
     },
     {
         "path": "projects/browser/crux-top-lists",
         "url": "https://github.com/zakird/crux-top-lists",
         "description": "Downloadable snapshots of the Chrome Top Million Websites pulled from public CrUX data in Google BigQuery.",
         "watchers": 20,
-        "forks": 54,
-        "stars": 861
+        "forks": 55,
+        "stars": 862
     },
     {
         "path": "projects/adversarysim/detectioneng/GHOSTS",
@@ -1829,7 +1829,7 @@
         "description": "GHOSTS (General Human-Oriented Synthetic Teammates and Systems) is a realistic user simulation framework for cyber experimentation, simulation, training, and exercise",
         "watchers": 22,
         "forks": 103,
-        "stars": 750
+        "stars": 751
     },
     {
         "path": "projects/tor/ansible-relayor",
@@ -1884,7 +1884,7 @@
         "url": "https://github.com/joshhighet/ransomwatch",
         "description": "the transparent ransomware claim tracker \ud83e\udd77\ud83c\udffc\ud83e\uddc5\ud83d\udda5\ufe0f",
         "watchers": 2,
-        "forks": 168,
+        "forks": 169,
         "stars": 1119
     },
     {
@@ -1925,7 +1925,7 @@
         "description": "Canarytokens helps track activity and actions on your network",
         "watchers": 44,
         "forks": 301,
-        "stars": 2301
+        "stars": 2305
     },
     {
         "path": "projects/recon/images/ela-image-forensics",
@@ -1949,7 +1949,7 @@
         "description": "List of Github repositories and articles with list of dorks for different search engines",
         "watchers": 49,
         "forks": 394,
-        "stars": 2806
+        "stars": 2808
     },
     {
         "path": "projects/adversarysim/pencode",
@@ -1996,8 +1996,8 @@
         "url": "https://github.com/mingrammer/diagrams.git",
         "description": ":art: Diagram as Code for prototyping cloud system architectures",
         "watchers": 394,
-        "forks": 2732,
-        "stars": 42840
+        "forks": 2734,
+        "stars": 42839
     },
     {
         "path": "projects/platforms/honeypots/honeypots",
@@ -2011,17 +2011,17 @@
         "path": "projects/devsec/tools/infisical",
         "url": "https://github.com/Infisical/infisical.git",
         "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-        "watchers": 71,
-        "forks": 2476,
-        "stars": 30958
+        "watchers": 72,
+        "forks": 2513,
+        "stars": 31069
     },
     {
         "path": "projects/recon/suites/maigret",
         "url": "https://github.com/soxoj/maigret.git",
         "description": "\ud83d\udd75\ufe0f\u200d\u2642\ufe0f Collect a dossier on a person by username from 6K websites",
-        "watchers": 186,
-        "forks": 3385,
-        "stars": 41526
+        "watchers": 187,
+        "forks": 3393,
+        "stars": 41558
     },
     {
         "path": "projects/recon/images/exifLooter",
@@ -2052,8 +2052,8 @@
         "url": "https://github.com/smallstep/certificates.git",
         "description": "\ud83d\udee1\ufe0f A private certificate authority (X.509 & SSH) & ACME server for secure automated certificate management, so you can use TLS everywhere & SSO for SSH.",
         "watchers": 81,
-        "forks": 625,
-        "stars": 9127
+        "forks": 626,
+        "stars": 9131
     },
     {
         "path": "projects/scanning/secrets/keyhacks",
@@ -2061,6 +2061,6 @@
         "description": "Keyhacks is a repository which shows quick ways in which API keys leaked by a bug bounty program can be checked to see if they're valid.",
         "watchers": 111,
         "forks": 1226,
-        "stars": 6405
+        "stars": 6406
     }
 ]
